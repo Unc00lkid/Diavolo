@@ -1,0 +1,48 @@
+{
+  "video": {
+    "scene_path": "assets/reference/scene.mp4",
+    "cache_dir": "assets/cache/scene",
+    "default_mode": "terminal",
+    "audio": true,
+    "loop": true
+  },
+  "render": {
+    "terminal_max_cols": 180,
+    "terminal_braille_bias": 0.58,
+    "horizontal_margin": 1,
+    "vertical_margin": 1,
+    "fallback_cell_width": 10,
+    "fallback_cell_height": 20
+  },
+  "intro": {
+    "enabled": true,
+    "black_frames": 5,
+    "duration": 1.6,
+    "initial_blur": 5.0,
+    "glitch_boost": 2.2
+  },
+  "effects": {
+    "scanlines": true,
+    "scanline_strength": 0.16,
+    "film_grain": true,
+    "grain_strength": 0.035,
+    "digital_noise": true,
+    "noise_strength": 0.018,
+    "horizontal_glitch": true,
+    "glitch_strength": 0.28,
+    "pixel_displacement": true,
+    "displacement_strength": 0.16,
+    "brightness_flicker": true,
+    "flicker_strength": 0.025,
+    "vignette": true,
+    "vignette_strength": 0.32,
+    "dithering": true,
+    "dithering_strength": 0.5,
+    "purple_monochrome": true,
+    "digital_distortion": true,
+    "distortion_strength": 0.22,
+    "contrast": 1.12,
+    "brightness": 1.08,
+    "seed": 1337
+  }
+}
