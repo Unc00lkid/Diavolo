@@ -117,3 +117,7 @@ python -m unittest discover -s tests -v
 ```
 
 The source code is MIT-licensed. The separately supplied anime video remains subject to its own copyright and is not covered by the project license.
+
+## Автор
+
+made by Unc00lkid -- @meitler
