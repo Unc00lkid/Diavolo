@@ -120,4 +120,4 @@ The source code is MIT-licensed. The separately supplied anime video remains sub
 
 ## Автор
 
-made by Unc00lkid -- @meitler
+made by Unc00lkid -- @Unc00lkid
